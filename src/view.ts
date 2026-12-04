@@ -56,7 +56,7 @@ export class SemanticSearchView extends ItemView {
     setIcon(this.clearBtn, 'x');
 
     const optionsBtn = bar.createEl('button', {
-      cls: 'semantic-search-button',
+      cls: 'semantic-search-button semantic-search-settings-btn',
       attr: { type: 'button', 'aria-label': 'Search settings' },
     });
     setIcon(optionsBtn, 'sliders-horizontal');

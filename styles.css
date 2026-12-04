@@ -127,6 +127,12 @@ Uses Obsidian CSS variables so the view follows the user's theme.
 	pointer-events: auto;
 }
 
+/* --- Settings button --- */
+
+.semantic-search-settings-btn {
+	margin-right: 16px;
+}
+
 /* --- Settings table under the search box, toggled by the sliders button --- */
 
 .semantic-search-settings {
