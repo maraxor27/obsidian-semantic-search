@@ -50,11 +50,10 @@ export class SemanticSearchView extends ItemView {
     });
 
     this.clearBtn = search.createEl('button', {
-      cls: 'semantic-search-button',
+      cls: 'semantic-search-button semantic-search-clear-btn',
       attr: { type: 'button', 'aria-label': 'Clear search' },
     });
     setIcon(this.clearBtn, 'x');
-    this.clearBtn.hide();
 
     const optionsBtn = bar.createEl('button', {
       cls: 'semantic-search-button',
@@ -84,7 +83,6 @@ export class SemanticSearchView extends ItemView {
 
     this.clearBtn.addEventListener('click', () => {
       this.queryInput.value = '';
-      this.clearBtn.hide();
       this.resultsEl.empty();
       this.queryInput.focus();
     });
@@ -118,10 +116,7 @@ export class SemanticSearchView extends ItemView {
     if (this.debounceTimer) window.clearTimeout(this.debounceTimer);
     this.debounceTimer = window.setTimeout(async () => {
       const query = this.queryInput.value.trim();
-      if (query) {
-        this.clearBtn.show();
-      } else {
-        this.clearBtn.hide();
+      if (!query) {
         this.resultsEl.empty();
         return;
       }

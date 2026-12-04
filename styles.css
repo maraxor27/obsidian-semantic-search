@@ -89,6 +89,44 @@ Uses Obsidian CSS variables so the view follows the user's theme.
 	color: var(--interactive-accent);
 }
 
+/* --- Clear (x) button --- */
+
+.semantic-search-clear-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	height: 20px;
+	min-width: 20px;
+	min-height: 20px;
+	border-radius: 50%;
+	background: transparent;
+	border: none;
+	box-shadow: none;
+	color: var(--text-muted);
+	cursor: pointer;
+	padding: 0;
+	margin: 0;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s ease, background 0.15s ease;
+}
+
+.semantic-search-clear-btn svg {
+	width: 12px;
+	height: 12px;
+}
+
+.semantic-search-clear-btn:hover {
+	background: var(--background-modifier-hover);
+	color: var(--text-muted);
+}
+
+.semantic-search-bar:hover .semantic-search-clear-btn {
+	opacity: 1;
+	pointer-events: auto;
+}
+
 /* --- Settings table under the search box, toggled by the sliders button --- */
 
 .semantic-search-settings {
