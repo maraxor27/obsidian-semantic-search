@@ -7,6 +7,12 @@ Uses Obsidian CSS variables so the view follows the user's theme.
 
 /* --- Search bar (styled after the native core search header) --- */
 
+.semantic-search-container {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
 .semantic-search-wrapper {
 	margin-bottom: 8px;
 }
@@ -123,6 +129,15 @@ Uses Obsidian CSS variables so the view follows the user's theme.
 }
 
 /* --- Results list --- */
+
+.semantic-search-results {
+	flex: 1;
+	min-height: 0;
+	overflow-y: auto;
+	overflow-x: hidden;
+	overflow-wrap: break-word;
+	word-break: break-word;
+}
 
 .semantic-search-result {
 	padding: 6px 8px;

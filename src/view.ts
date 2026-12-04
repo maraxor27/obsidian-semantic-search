@@ -33,6 +33,7 @@ export class SemanticSearchView extends ItemView {
   async onOpen() {
     const { containerEl } = this;
     containerEl.empty();
+    containerEl.addClass('semantic-search-container');
 
     const wrapper = containerEl.createDiv('semantic-search-wrapper');
 
