@@ -131,6 +131,11 @@ Uses Obsidian CSS variables so the view follows the user's theme.
 
 .semantic-search-settings-btn {
 	margin-right: 16px;
+	background: transparent !important;
+}
+
+.semantic-search-settings-btn:hover {
+	background: transparent !important;
 }
 
 /* --- Settings table under the search box, toggled by the sliders button --- */
