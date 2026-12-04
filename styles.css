@@ -122,7 +122,7 @@ Uses Obsidian CSS variables so the view follows the user's theme.
 	color: var(--text-muted);
 }
 
-.semantic-search-bar:hover .semantic-search-clear-btn {
+.semantic-search-clear-btn.is-visible {
 	opacity: 1;
 	pointer-events: auto;
 }

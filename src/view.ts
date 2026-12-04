@@ -116,6 +116,7 @@ export class SemanticSearchView extends ItemView {
     if (this.debounceTimer) window.clearTimeout(this.debounceTimer);
     this.debounceTimer = window.setTimeout(async () => {
       const query = this.queryInput.value.trim();
+      this.clearBtn.toggleClass('is-visible', query.length > 0);
       if (!query) {
         this.resultsEl.empty();
         return;
