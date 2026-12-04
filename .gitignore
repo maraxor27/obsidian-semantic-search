@@ -12,6 +12,9 @@ node_modules
 # They should be uploaded to GitHub releases instead.
 main.js
 
+# Release assets (built on demand, uploaded to GitHub releases).
+*.zip
+
 # Copied from node_modules by the build script (release asset).
 sql-wasm.wasm
 
